@@ -1,16 +1,33 @@
-*.iml
-.gradle
-/local.properties
-/.idea/caches
-/.idea/libraries
-/.idea/modules.xml
-/.idea/workspace.xml
-/.idea/navEditor.xml
-/.idea/assetWizardSettings.xml
-.DS_Store
-/build
-/captures
-.externalNativeBuild
-.cxx
-google-services.json
+# Gradle
+.gradle/
+build/
+.kotlin/
+app/build/
+
+# Local config (SDK paths, etc.)
 local.properties
+
+# Logs / OS
+*.log
+.DS_Store
+
+# Android Studio
+captures/
+.externalNativeBuild/
+.cxx/
+*.iml
+.idea/
+
+# Build outputs
+*.aab
+*.apk
+output-metadata.json
+*.hprof
+
+# Keystores
+*.jks
+*.keystore
+
+# Google / Firebase secrets
+google-services.json
+app/google-services.json
